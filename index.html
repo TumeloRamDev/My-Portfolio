@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rametsi Tumelo Gift — Personal Website</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#041044;       /* Deep Navy */
+      --card:#0a1a3d;     /* Dark Teal/Navy mix */
+      --muted:#9bb7c6;    /* Muted light teal-gray */
+      --accent:#00838f;   /* Teal accent */
+      --accent2:#3b0a68;  /* Deep purple secondary */
+      --glass: rgba(255,255,255,0.03);
+      --max-width:1100px; --radius:14px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body {
+  margin:0;
+  font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+  background: linear-gradient(
+    180deg,
+    #0c7a84 0%,
+    #08477d 40%,
+    #2b0a57 80%,
+    #150030 100%
+  );
+  background-attachment: fixed; /* creates smooth fade effect while scrolling */
+  color:#eaf2f5;
+  -webkit-font-smoothing:antialiased;
+  line-height:1.5;
+}
+
+    .container{max-width:var(--max-width);margin:32px auto;padding:28px}
+    h1 span {
+  color: #a8f4ff; /* light aqua accent for visibility */
+  font-weight: 700;
+}
+
+    /* Header / nav */
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .avatar{width:64px;height:64px;border-radius:12px;overflow:hidden;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center}
+    .avatar img{width:100%;height:100%;object-fit:cover;border-radius:12px}
+    nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-weight:600}
+    nav a:hover{color:#fff}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 380px;gap:28px;margin-top:28px;align-items:center}
+    .hero-card{background:linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.01));border-radius:var(--radius);padding:28px;box-shadow:0 6px 30px rgba(0,0,0,0.6)}
+    h1{margin:0;font-size:clamp(32px,4vw,44px);letter-spacing:-0.02em}
+    p.lead{color:var(--muted);margin-top:12px}
+.hero-card, .card, .profile-box {
+  background: rgba(10, 15, 30, 0.65); /* darker translucent background */
+  backdrop-filter: blur(8px);
+  border-radius: var(--radius);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.6);
+}
+    .profile-box{background:var(--card);border-radius:12px;padding:20px;text-align:center}
+    .profile-img{width:140px;height:140px;border-radius:14px;overflow:hidden;margin:0 auto 12px;background:linear-gradient(180deg,var(--accent),var(--accent2));display:grid;place-items:center}
+    .profile-img img{width:100%;height:100%;object-fit:cover;border-radius:14px}
+    .profile-name{font-weight:700;font-size:20px}
+    .profile-role{color:var(--muted);margin-bottom:8px}
+
+    /* Sections */
+    section{margin-top:28px}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+    .card{background:var(--glass);padding:20px;border-radius:12px}
+
+    ul.skills{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:10px}
+    ul.skills li{background:rgba(255,255,255,0.05);padding:8px 12px;border-radius:999px;font-weight:600;color:var(--muted)}
+
+    .projects .item{display:block;padding:14px;border-radius:10px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.04));margin-bottom:12px;text-decoration:none;color:inherit}
+    .projects .item h4{margin:0}
+    .projects .item p{color:var(--muted);margin:6px 0 0}
+
+    /* Contact */
+    .contact-row{display:flex;gap:12px;align-items:center}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:linear-gradient(90deg,var(--accent),var(--accent2));color:white;text-decoration:none;font-weight:700}
+
+    footer{margin-top:40px;color:var(--muted);font-size:13px;text-align:center}
+
+    /* Responsive */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr;}
+      .grid{grid-template-columns:1fr}
+      nav a{margin-left:12px}
+    }
+
+    @media (max-width:420px){
+      .avatar{width:48px;height:48px}
+      .profile-img{width:120px;height:120px}
+      header{gap:8px}
+      .container{padding:18px}
+    }
+
+    /* Utility */
+    .muted{color:var(--muted)}
+    .small{font-size:13px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="avatar"><img src="me.jpg"></div>
+        <div>
+          <div style="font-weight:700">Rametsi Gift</div>
+          <div class="small muted">BCom Computer Science student • Port Elizabeth</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-card">
+          <h1>Hi — I'm <span style="color:var(--accent)">Rametsi Tumelo Gift</span></h1>
+          <p class="lead">I'm a student and web designer who builds clean, accessible websites and educational tools. I enjoy learning new technologies and making projects that help students study more effectively.</p>
+
+          <div style="margin-top:18px">
+            <a class="btn" href="#projects">See projects</a>
+            <a href="#contact" style="margin-left:12px;color:var(--muted);text-decoration:none;font-weight:700">Contact me</a>
+          </div>
+
+          <div style="display:flex;gap:12px;margin-top:18px;align-items:center">
+            <div class="card small" style="padding:10px">📚 BCom: Computer Sciences</div>
+            <div class="card small">🏋️‍♂️ Gym • Port Elizabeth</div>
+          </div>
+        </div>
+
+        <aside class="profile-box">
+          <div class="profile-img"><img src="me.jpg" alt="Profile image"></div>
+          <div class="profile-name">Your Name</div>
+          <div class="profile-role muted">Student • Web & App Dev</div>
+          <p class="muted small">From: Tshiozwi (Venda), Limpopo</p>
+
+          <div style="margin-top:12px;text-align:left;width:100%">
+            <div class="card small" style="margin-bottom:10px">🎓 Education<br><strong>BCom — Computer Sciences</strong></div>
+            <div class="card small">💼 Building <strong>GiftPay</strong> — secure marketplace (escrow)</div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="about">
+        <div class="hero-card">
+          <h2>About me</h2>
+          <p class="muted">Hi, I’m Tumelo — a passionate and driven developer, designer, and student with 
+            a focus on creating impactful solutions. I built this portfolio to share my skills, projects, and growth journey, and to give potential collaborators and employers a clear picture of what I can bring to the table. I enjoy learning, solving problems,
+             and turning ideas into reality, and I’m always looking for opportunities to challenge myself and add value.</p>
+        </div>
+      </section>
+
+      <section id="skills" class="grid">
+        <div class="card">
+          <h3>Skills</h3>
+          <ul class="skills">
+            <li>HTML & CSS</li>
+            <li>Responsive Design</li>
+            <li>Java (academic)</li>
+            <li>C# (academic)</li>
+            <li>Git / GitHub</li>
+            <li>UI Design</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Experience & Projects</h3>
+          <p class="muted">Briefly list internships, capstone, or notable personal projects.</p>
+          <div style="margin-top:10px">
+            <div class="small">• StudyMate — study tracker & AI tools (capstone)</div>
+            <div class="small">• GiftPay — secure SA marketplace (escrow)</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="projects">
+        <h2>Projects</h2>
+        <a class="item" href="#">
+          <h4>StudyMate</h4>
+          <p class="muted">A study tracking web app with an AI assistant for summarising notes and quizzing users.</p>
+        </a>
+        <a class="item" href="#">
+          <h4>GiftPay</h4>
+          <p class="muted">An online marketplace focused on escrow payments to protect buyers and sellers.</p>
+        </a>
+      </section>
+
+      <section id="contact">
+        <div class="card">
+          <h3>Contact</h3>
+          <p class="muted">Email: <strong>rametsigift2@gmail.com</strong></p>
+          <div class="contact-row" style="margin-top:10px">
+            <a class="btn" href="mailto:rametsigift2@gmail.com">Email me</a>
+            <a href="https://github.com/TumeloRamDev" class="muted small" style="align-self:center"> GitHub</a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div>© <span id="year">2025</span> Rametsi Gift Tumelo — Built with HTML & CSS</div>
+    </footer>
+  </div>
+</body>
+</html>
